@@ -1,0 +1,285 @@
+import { Slide, Service, TeamMember, Stat, UtilityPage } from '@/types';
+
+export const slides: Slide[] = [
+  {
+    id: 1,
+    image: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1200&q=80&auto=format&fit=crop',
+    badge: 'greenze · agri-tech',
+    badgeIcon: 'fa-seedling',
+    title: 'Modern farming',
+    subtitle: 'empowering farmers & communities',
+    description: 'Smart solutions for sustainable agriculture, from soil to harvest.',
+    primaryBtn: { text: 'VIEW OUR SERVICES', icon: 'fa-leaf', href: '/services' },
+    secondaryBtn: { text: 'CONTACT US', icon: 'fa-envelope', href: '/contact' },
+  },
+  {
+    id: 2,
+    image: 'https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?w=1200&q=80&auto=format&fit=crop',
+    badge: 'agribusiness',
+    badgeIcon: 'fa-tractor',
+    title: 'Grow smarter',
+    subtitle: 'data-driven · resilient · local',
+    description: 'Connect with markets, optimize yields, and build a thriving future.',
+    primaryBtn: { text: 'OUR SERVICES', icon: 'fa-chart-line', href: '/services' },
+    secondaryBtn: { text: 'CONTACT US', icon: 'fa-envelope', href: '/contact' },
+  },
+  {
+    id: 3,
+    image: 'https://images.unsplash.com/photo-1593113598332-cd288d649433?w=1200&q=80&auto=format&fit=crop',
+    badge: 'communities',
+    badgeIcon: 'fa-hand-holding-heart',
+    title: 'Shared harvest',
+    subtitle: 'stronger together',
+    description: 'Empowering rural communities with knowledge, tools, and fair trade.',
+    primaryBtn: { text: 'VIEW SERVICES', icon: 'fa-users', href: '/services' },
+    secondaryBtn: { text: 'CONTACT US', icon: 'fa-envelope', href: '/contact' },
+  },
+];
+
+export const services: Service[] = [
+  {
+    slug: 'smart-farming',
+    icon: 'fa-seedling',
+    title: 'Smart farming',
+    shortDesc: 'Precision agriculture, IoT sensors, and real-time crop insights.',
+    description: [
+      'Our smart farming solutions integrate IoT sensors, satellite imagery, and AI-driven analytics to give you real-time visibility into your crops. From soil moisture monitoring to pest prediction, we help you make data-backed decisions that increase yield and reduce waste.',
+      'We deploy a network of field sensors that track temperature, humidity, soil pH, and nutrient levels. This data flows into our cloud dashboard where machine learning models identify patterns and alert you to issues before they become problems.',
+      'Whether you manage a small family farm or a large agribusiness, our smart farming platform scales to your needs and integrates with existing equipment.',
+    ],
+    benefits: [
+      'Real-time crop health monitoring',
+      'AI-powered pest and disease prediction',
+      'Up to 30% reduction in water usage',
+      'Data dashboard accessible from any device',
+      'Integration with existing farm equipment',
+    ],
+    image: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800&q=80&auto=format&fit=crop',
+  },
+  {
+    slug: 'water-management',
+    icon: 'fa-hand-holding-water',
+    title: 'Water management',
+    shortDesc: 'Efficient irrigation, rainwater harvesting, and drought resilience.',
+    description: [
+      'Water is the lifeblood of agriculture. Our water management solutions help you optimize every drop through smart irrigation controllers, soil moisture sensors, and weather-based scheduling.',
+      'We design and install rainwater harvesting systems tailored to your region\'s rainfall patterns, combined with drip irrigation that delivers water directly to the root zone, minimizing evaporation and runoff.',
+      'Our drought resilience programs include water budgeting tools, aquifer monitoring, and contingency planning so your farm stays productive even in dry years.',
+    ],
+    benefits: [
+      'Smart irrigation scheduling based on weather data',
+      'Rainwater harvesting system design',
+      'Up to 50% improvement in water-use efficiency',
+      'Drought resilience planning',
+      'Automated drip and sprinkler control',
+    ],
+    image: 'https://images.unsplash.com/photo-1531834685032-c34bf0d84c77?w=800&q=80&auto=format&fit=crop',
+  },
+  {
+    slug: 'community-hubs',
+    icon: 'fa-people-arrows',
+    title: 'Community hubs',
+    shortDesc: 'Training, cooperative networks, and local market connections.',
+    description: [
+      'Farming is stronger when communities work together. Our community hub program establishes physical and digital spaces where farmers can access training, share knowledge, and connect with buyers.',
+      'We set up training centers equipped with demonstration plots, workshop spaces, and digital classrooms. Topics range from sustainable farming techniques to financial literacy and digital marketing.',
+      'Our cooperative networking platform connects farmers with each other and with fair-trade buyers, enabling bulk purchasing of inputs and collective bargaining for better prices.',
+    ],
+    benefits: [
+      'Access to training and certification programs',
+      'Cooperative purchasing power for inputs',
+      'Direct connections to fair-trade buyers',
+      'Knowledge sharing with peer farmers',
+      'Digital platform for market access',
+    ],
+    image: 'https://images.unsplash.com/photo-1593113598332-cd288d649433?w=800&q=80&auto=format&fit=crop',
+  },
+  {
+    slug: 'agri-finance',
+    icon: 'fa-chart-pie',
+    title: 'Agri-finance',
+    shortDesc: 'Access to funding, insurance, and data-driven risk assessment.',
+    description: [
+      'Access to capital is one of the biggest challenges for farmers. Our agri-finance services bridge the gap between farmers and financial institutions using data-driven risk assessment models.',
+      'We help farmers prepare loan applications with comprehensive farm data — historical yields, soil health reports, and market analysis — that give lenders confidence. Our platform also connects farmers with microfinance institutions, government grants, and impact investors.',
+      'We offer parametric insurance products that pay out automatically when weather triggers (like drought or flood) are met, so you get funds fast when you need them most.',
+    ],
+    benefits: [
+      'Data-enhanced loan applications',
+      'Connection to microfinance and grants',
+      'Parametric weather insurance',
+      'Financial literacy training',
+      'Crowdfunding and impact investment access',
+    ],
+    image: 'https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=800&q=80&auto=format&fit=crop',
+  },
+  {
+    slug: 'soil-health',
+    icon: 'fa-flask',
+    title: 'Soil health',
+    shortDesc: 'Comprehensive soil testing, regeneration, and carbon sequestration.',
+    description: [
+      'Healthy soil is the foundation of productive farming. Our soil health program combines laboratory testing, regenerative agriculture practices, and carbon sequestration monitoring to restore and enhance your soil.',
+      'We conduct comprehensive soil analysis covering pH, organic matter, microbial activity, and nutrient profiles. Based on the results, we develop customized soil regeneration plans using cover cropping, reduced tillage, composting, and biochar.',
+      'Our carbon sequestration monitoring helps you quantify your soil\'s carbon storage, opening up opportunities for carbon credit markets.',
+    ],
+    benefits: [
+      'Comprehensive soil analysis and mapping',
+      'Custom regeneration plans',
+      'Increased organic matter and water retention',
+      'Carbon credit eligibility',
+      'Long-term yield improvement',
+    ],
+    image: 'https://images.unsplash.com/photo-1560493676-04071c5f467b?w=800&q=80&auto=format&fit=crop',
+  },
+  {
+    slug: 'marketplace',
+    icon: 'fa-store',
+    title: 'Farm marketplace',
+    shortDesc: 'Direct-to-consumer sales platform, logistics, and brand building.',
+    description: [
+      'Cut out the middleman and capture more value from your harvest. Our farm marketplace connects you directly with consumers, restaurants, and retailers who want fresh, locally-grown produce.',
+      'We provide an e-commerce platform tailored for agricultural products — from fresh produce and grains to value-added items like jams, flours, and crafts. The platform handles listings, payments, and logistics coordination.',
+      'We also help you build your farm brand with professional photography, storytelling, and marketing support so customers know the people behind their food.',
+    ],
+    benefits: [
+      'Direct-to-consumer online store',
+      'Integrated payment and logistics',
+      'Farm branding and storytelling support',
+      'Access to restaurant and retail buyers',
+      'Real-time inventory management',
+    ],
+    image: 'https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=800&q=80&auto=format&fit=crop',
+  },
+];
+
+export const stats: Stat[] = [
+  { id: 1, value: '12,000+', label: 'Farmers Empowered', icon: 'fa-users' },
+  { id: 2, value: '45%', label: 'Average Yield Increase', icon: 'fa-chart-line' },
+  { id: 3, value: '3M+', label: 'Acres Under Management', icon: 'fa-map-marked-alt' },
+  { id: 4, value: '98%', label: 'Client Satisfaction', icon: 'fa-star' },
+];
+
+export const team: TeamMember[] = [
+  {
+    id: 1,
+    name: 'Dr. Amina Diallo',
+    role: 'CEO & Co-Founder',
+    bio: 'Agronomist with 20+ years of experience in sustainable farming across Africa and Southeast Asia. PhD in Agricultural Sciences from Wageningen University.',
+    image: 'https://i.pravatar.cc/400?img=25',
+  },
+  {
+    id: 2,
+    name: 'James Mwangi',
+    role: 'CTO & Co-Founder',
+    bio: 'Software engineer turned agri-tech innovator. Previously led engineering teams at FarmBot and IBM Research Africa.',
+    image: 'https://i.pravatar.cc/400?img=53',
+  },
+  {
+    id: 3,
+    name: 'Dr. Elena Vasquez',
+    role: 'Head of Water Solutions',
+    bio: 'Hydrologist specializing in arid-region water management. Former advisor to the UN Food and Agriculture Organization.',
+    image: 'https://i.pravatar.cc/400?img=44',
+  },
+  {
+    id: 4,
+    name: 'Kwame Asante',
+    role: 'Head of Research',
+    bio: 'Plant geneticist focused on climate-resilient crop varieties. Holds several patents in drought-tolerant maize breeding.',
+    image: 'https://i.pravatar.cc/400?img=60',
+  },
+  {
+    id: 5,
+    name: 'Sarah Ochieng',
+    role: 'Director of Community Programs',
+    bio: 'Community development specialist with 15 years of experience building farmer cooperatives and market access programs.',
+    image: 'https://i.pravatar.cc/400?img=47',
+  },
+  {
+    id: 6,
+    name: 'Grace Ndegwa',
+    role: 'Head of Agri-Finance',
+    bio: 'Microfinance expert who has facilitated over $5M in agricultural loans. Certified Financial Inclusion professional.',
+    image: 'https://i.pravatar.cc/400?img=23',
+  },
+];
+
+export const utilities: UtilityPage[] = [
+  {
+    slug: 'privacy-policy',
+    title: 'Privacy Policy',
+    content: [
+      'AgriSeta respects your privacy and is committed to protecting your personal data. This privacy policy explains how we collect, use, and safeguard your information when you use our services and website.',
+      'We collect information you provide directly, such as your name, email address, phone number, and farm details when you register for our services, subscribe to our newsletter, or contact us through our website.',
+      'We also automatically collect certain technical information, including IP address, browser type, device information, and usage data through cookies and similar technologies.',
+      'Your information is used to provide and improve our services, process transactions, send relevant communications, and comply with legal obligations. We never sell your personal data to third parties.',
+      'We implement appropriate security measures to protect your personal information, including encryption, access controls, and regular security audits.',
+      'You have the right to access, correct, or delete your personal data at any time. You can also opt out of marketing communications by contacting us or using the unsubscribe link in our emails.',
+      'This policy may be updated periodically. We will notify you of any material changes by posting the updated policy on this page and, where appropriate, by email.',
+    ],
+    updatedAt: '2026-06-01',
+  },
+  {
+    slug: 'terms-of-service',
+    title: 'Terms of Service',
+    content: [
+      'These Terms of Service govern your use of AgriSeta\'s website, platform, and services. By accessing or using our services, you agree to be bound by these terms.',
+      'You must be at least 18 years old or have the consent of a parent or guardian to use our services. You are responsible for maintaining the confidentiality of your account credentials.',
+      'AgriSeta provides technology and consulting services for agriculture. We strive for accuracy in all our recommendations, but we do not guarantee specific outcomes or yields.',
+      'All content, trademarks, and intellectual property on our platform are owned by AgriSeta or our licensors. You may not reproduce, distribute, or create derivative works without our express permission.',
+      'We reserve the right to suspend or terminate accounts that violate these terms, engage in fraudulent activity, or misuse our platform.',
+      'AgriSeta is not liable for indirect, incidental, or consequential damages arising from your use of our services. Our total liability is limited to the amount you paid for the specific service giving rise to the claim.',
+      'These terms are governed by the laws of the jurisdiction in which AgriSeta is registered. Any disputes shall be resolved through arbitration in accordance with UNCITRAL rules.',
+    ],
+    updatedAt: '2026-05-15',
+  },
+  {
+    slug: 'refund-policy',
+    title: 'Refund & Cancellation Policy',
+    content: [
+      'We want you to be satisfied with our services. This policy outlines the conditions under which refunds and cancellations are available.',
+      'For digital platform subscriptions, you may cancel at any time. Refunds are provided on a pro-rata basis for the unused portion of your subscription period.',
+      'For consulting and field services, a 50% deposit is required to book. This deposit is refundable if you cancel at least 14 days before the scheduled service date. Cancellations within 14 days of the service date are non-refundable.',
+      'For one-time purchases (reports, training materials, etc.), refunds are available within 7 days of purchase if the materials have not been downloaded or accessed.',
+      'To request a refund, contact us at support@greenze.ag with your order details and reason for the request. We process refunds within 10 business days.',
+      'We reserve the right to modify this policy with 30 days\' notice. Changes will be communicated via email and posted on our website.',
+    ],
+    updatedAt: '2026-04-20',
+  },
+  {
+    slug: 'cookie-policy',
+    title: 'Cookie Policy',
+    content: [
+      'AgriSeta uses cookies and similar tracking technologies to enhance your browsing experience, analyze site traffic, and provide personalized content.',
+      'Cookies are small text files stored on your device by your web browser. They help us remember your preferences, understand how you use our site, and improve our services.',
+      'We use the following types of cookies: essential cookies (required for the website to function), analytics cookies (to understand how visitors interact with our site), preference cookies (to remember your settings), and marketing cookies (to deliver relevant content).',
+      'You can control cookies through your browser settings. Most browsers allow you to block or delete cookies, though this may affect the functionality of our website.',
+      'We use Google Analytics to collect anonymized data about site usage. You can opt out of Google Analytics by installing the Google Analytics Opt-out Browser Add-on.',
+      'Third-party services we use (such as payment processors) may set their own cookies. We do not have control over these cookies.',
+      'By continuing to use our website without adjusting your browser settings, you consent to our use of cookies as described in this policy.',
+    ],
+    updatedAt: '2026-03-10',
+  },
+  {
+    slug: 'accessibility',
+    title: 'Accessibility Statement',
+    content: [
+      'AgriSeta is committed to ensuring digital accessibility for all users, including those with disabilities. We continuously work to improve the accessibility of our website and platform.',
+      'We strive to conform to the Web Content Accessibility Guidelines (WCAG) 2.1 Level AA standards. Our team regularly audits our digital properties and addresses accessibility issues as they are identified.',
+      'Our accessibility efforts include: providing text alternatives for non-text content, ensuring sufficient color contrast, enabling keyboard navigation, offering resizable text, and structuring content with proper heading hierarchies.',
+      'We use automated testing tools and conduct manual accessibility reviews to identify and fix issues. Third-party components integrated into our platform are also evaluated for accessibility compliance.',
+      'If you encounter any accessibility barriers while using our website or services, please contact us at accessibility@greenze.ag. We will make every reasonable effort to accommodate your needs.',
+      'This statement was last updated on the date shown below. We review and update it regularly as we continue our accessibility work.',
+    ],
+    updatedAt: '2026-02-28',
+  },
+];
+
+export const siteNav = [
+  { label: 'Home', href: '/' },
+  { label: 'About Us', href: '/about' },
+  { label: 'Services', href: '/services' },
+  { label: 'Pricing', href: '/pricing' },
+  { label: 'Contact', href: '/contact' },
+];
